@@ -1,0 +1,17 @@
+# NAME: Longbridge Overseas
+# AUTHOR: tockbird
+# UPDATED: 2026-12-05
+# 说明：安全默认规则 + 解析在海外的官网/门户/OpenAPI 域名。
+#       如果你的长桥账号登录走的是 app.longbridge.com / longbridge.xyz，
+#       可以改用这一份；但 lbkrs.com / lbctrl.com / wbrks.com 仍然不要代理。
+# DOMAIN: 9
+# TOTAL: 9
+DOMAIN,ws-gl.lbkrs.com
+DOMAIN,quote-gl.lbkrs.com
+DOMAIN-SUFFIX,longbridge.com
+DOMAIN-SUFFIX,longbridge.xyz
+DOMAIN-SUFFIX,longbridge.global
+DOMAIN-SUFFIX,longbridge.hk
+DOMAIN-SUFFIX,longbridge.sg
+DOMAIN-SUFFIX,longbridgewhale.com
+DOMAIN-SUFFIX,whalesit.xyz

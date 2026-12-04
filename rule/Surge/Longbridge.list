@@ -1,0 +1,11 @@
+# NAME: Longbridge
+# AUTHOR: tockbird
+# UPDATED: 2026-12-05
+# 说明：仅包含解析结果在海外的长桥端点，供 RULE-SET 引用后统一指向代理策略。
+# 注意：lbkrs.com / lbctrl.com / wbrks.com / pbkrs.com 下的登录与鉴权接口
+#       （api-gl.lbkrs.com、app.lbkrs.com 等）解析结果在境内，必须保持 DIRECT，
+#       否则长桥会按出口 IP 判定异常，导致登录失败（_ping 返回 404、auth 拿不到 token）。
+# DOMAIN: 2
+# TOTAL: 2
+DOMAIN,ws-gl.lbkrs.com
+DOMAIN,quote-gl.lbkrs.com
